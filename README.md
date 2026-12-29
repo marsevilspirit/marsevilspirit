@@ -5,19 +5,19 @@ If you want to find me, contact me at marsevilspirit@gmail.com
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 February 2024 - To: 27 December 2026
+From: 18 February 2024 - To: 28 December 2026
 
-Total Time: 4,933 hrs 37 mins
+Total Time: 4,953 hrs 50 mins
 
-Rust                       1,149 hrs 11 mins     █████▓░░░░░░░░░░░░░░░░░░░   23.29 %
-Go                         705 hrs 2 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   14.29 %
-C++                        595 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.07 %
-Markdown                   490 hrs 58 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.95 %
-sh                         277 hrs 12 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.62 %
-Swift                      171 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 %
-Python                     150 hrs 42 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.05 %
-TypeScript                 71 hrs 44 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.45 %
-C                          58 hrs 41 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.19 %
+Rust                       1,158 hrs             ██████░░░░░░░░░░░░░░░░░░░   23.38 %
+Go                         705 hrs 2 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   14.23 %
+C++                        595 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.02 %
+Markdown                   495 hrs 8 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.00 %
+sh                         277 hrs 12 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.60 %
+Swift                      171 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 %
+Python                     155 hrs 28 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.14 %
+TypeScript                 71 hrs 54 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.45 %
+C                          58 hrs 41 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.18 %
 ```
 
 <!--END_SECTION:waka-->
